@@ -110,7 +110,7 @@ Charts meant to be read in five seconds: the title states the finding, team logo
 ## CFB GameDay Board
 **Web and App Store · Public, MIT**
 
-Every FBS game of the week on one screen: venue, kickoff-hour weather and TV, then live scores and a game sheet with the box score, drives and win probability. It runs on the web and as a free app for iPhone, iPad and Mac, with a Home Screen widget. No ads, no account, and no data collected.
+Every FBS game of the week on one screen: venue, kickoff-hour weather and TV, then live scores and a full-page game view with the box score, every player's stats, drives and win probability; open games become tabs, up to four side by side. It runs on the web and as a free app for iPhone, iPad and Mac, with a Home Screen widget. The same site runs a stats-only pro football board at [cfbgameday.app/nfl](https://cfbgameday.app/nfl), with play-by-play game sheets and a companion iPhone app. No ads, no account, and no data collected.
 
 <p align="center">
   <img src="./images/cfb_gameday/2026-10-28_game-sheet-desktop.png" width="700" alt="CFB GameDay Board game sheet on desktop: Delaware 35, Western Kentucky 21, final, with the line score by quarter and every scoring play">
@@ -126,6 +126,13 @@ Every FBS game of the week on one screen: venue, kickoff-hour weather and TV, th
 <p align="center">
   <img src="./images/cfb_gameday/app-store_game-sheet-iphone.png" width="28%" alt="App Store screenshot, iPhone: every score, drive and stat, shown on the game sheet's scoring tab for Southern Miss 34, Troy 55">
   <img src="./images/cfb_gameday/app-store_game-sheet-ipad.png" width="46%" alt="App Store screenshot, iPad: the same game sheet open over the board">
+</p>
+<p align="center">
+  <img src="./images/cfb_gameday/2026-12-15_pro-football-box-desktop.png" width="700" alt="The pro football board's game sheet on desktop: Texans 19, Commanders 22 in overtime, with the line score, touchdown scorers and the receiving table">
+</p>
+<p align="center">
+  <img src="./images/cfb_gameday/2026-12-15_pro-football-drives-phone.png" width="260" alt="The pro football board's game sheet on a phone: every drive of Texans at Commanders with its start, plays, yards and time">
+  <img src="./images/cfb_gameday/2026-12-15_iphone-widget-medium.png" width="260" alt="The medium Today's Games widget on the iPhone Home Screen during bowl week: two bowl games with kickoff time, TV and forecast">
 </p>
 </details>
 
