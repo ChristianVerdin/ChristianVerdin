@@ -124,6 +124,9 @@ Every FBS game of the week on one screen: venue, kickoff-hour weather and TV, th
 <summary><b>More screenshots</b></summary>
 <br>
 <p align="center">
+  <img src="./images/cfb_gameday/2026-12-22_game-view-three-panes.png" width="700" alt="CFB GameDay Board game view on desktop during a live bowl game: three games side by side, Arizona State 14, Washington 14 in the second quarter next to two finals, each with its line score and scoring plays, and a tab for each open game">
+</p>
+<p align="center">
   <img src="./images/cfb_gameday/app-store_game-sheet-iphone.png" width="28%" alt="App Store screenshot, iPhone: every score, drive and stat, shown on the game sheet's scoring tab for Southern Miss 34, Troy 55">
   <img src="./images/cfb_gameday/app-store_game-sheet-ipad.png" width="46%" alt="App Store screenshot, iPad: the same game sheet open over the board">
 </p>
